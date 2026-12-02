@@ -1,0 +1,1 @@
+Coloque nesta pasta as imagens lula.jpeg, candidato2.jpg e candidato3.jpg. Elas são referenciadas pelo App.jsx.

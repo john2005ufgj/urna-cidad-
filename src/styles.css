@@ -1,0 +1,73 @@
+* { box-sizing: border-box; }
+:root { font-family: Arial, Helvetica, sans-serif; color: #111; background: #ebebe6; font-synthesis: none; }
+html, body, #root { width: 100%; min-height: 100%; margin: 0; }
+body { min-width: 320px; background: #ebebe6; }
+button, input { font-family: Arial, Helvetica, sans-serif; }
+button { -webkit-tap-highlight-color: transparent; }
+.app-shell { min-height: 100vh; padding: 18px; background: #ebebe6; }
+.urna-container { width: 100%; max-width: 850px; min-height: 520px; margin: 0 auto; padding: 18px; background: #ebebe6; }
+.urna-title { display: flex; min-height: 42px; align-items: center; justify-content: center; margin-bottom: 12px; font-size: 23px; font-weight: 700; text-align: center; }
+.urna-layout { display: grid; grid-template-columns: minmax(0, 1fr) 235px; gap: 12px; align-items: stretch; }
+.urna-screen { display: flex; min-width: 0; min-height: 430px; align-items: center; justify-content: space-between; gap: 15px; padding: 15px; border: 2px solid #808080; background: #fff; }
+.urna-data { display: flex; min-width: 0; flex: 1; align-self: stretch; flex-direction: column; justify-content: space-between; gap: 20px; }
+.number-entry label { display: block; margin-bottom: 8px; font-size: 16px; font-weight: 700; }
+.number-display { display: flex; width: 220px; max-width: 100%; height: 48px; align-items: center; justify-content: center; border: 1px solid #777; background: #fff; font-family: "Courier New", monospace; font-size: 30px; font-weight: 700; white-space: pre; }
+.candidate-identification { display: flex; flex: 1; flex-direction: column; justify-content: center; gap: 10px; text-align: center; }
+.candidate-identification h2 { margin: 0; font-size: 19px; font-weight: 700; overflow-wrap: anywhere; }
+.candidate-identification p { min-height: 18px; margin: 0; font-size: 14px; }
+.candidate-identification span { font-size: 14px; }
+.candidate-photo { display: flex; width: 180px; height: 210px; flex: 0 0 180px; align-items: center; justify-content: center; overflow: hidden; border: 1px solid #d3d3d3; background: #fff; font-size: 14px; text-align: center; }
+.candidate-photo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.candidate-photo span { padding: 8px; overflow-wrap: anywhere; }
+.urna-side { display: flex; min-width: 0; flex-direction: column; justify-content: space-between; gap: 8px; }
+.numeric-keypad { display: grid; min-height: 270px; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(4, 1fr); gap: 7px; }
+.key-button { min-width: 0; min-height: 58px; padding: 5px; border: 1px solid #333; border-radius: 2px; background: #2d2d2d; color: #fff; font-size: 19px; font-weight: 700; cursor: pointer; }
+.key-button:hover:not(:disabled) { background: #444; }
+.key-button:disabled { cursor: not-allowed; opacity: .65; }
+.key-correct { background: #d2412d; font-size: 12px; }
+.key-correct:hover:not(:disabled) { background: #b93322; }
+.key-empty { display: block; }
+.urna-actions { display: grid; grid-template-columns: 1fr; gap: 7px; }
+.urna-actions button { min-height: 48px; padding: 8px; border: 1px solid #333; border-radius: 2px; font-size: 17px; font-weight: 700; cursor: pointer; }
+.urna-actions button:disabled { cursor: not-allowed; opacity: .65; }
+.button-white { background: #fff; color: #111; }
+.button-white:hover:not(:disabled) { background: #eee; }
+.button-confirm { min-height: 55px !important; background: #1e9641; color: #fff; }
+.button-confirm:hover:not(:disabled) { background: #187b35; }
+.urna-footer { margin-top: 18px; color: #555; font-size: 12px; text-align: center; }
+.finish-message { margin-top: 14px; padding: 12px; border: 1px solid #aaa; background: #fff; font-size: 14px; text-align: center; }
+.error-message { margin: 12px 0; padding: 10px; color: #a51d16; background: #fff0ee; font-size: 14px; text-align: center; overflow-wrap: anywhere; }
+.admin-access { max-width: 420px; margin: 28px auto 0; text-align: center; }
+.admin-toggle { padding: 8px 12px; border: 1px solid #999; background: transparent; color: #333; font-size: 13px; cursor: pointer; }
+.admin-form { display: grid; gap: 9px; margin-top: 12px; padding: 14px; border: 1px solid #aaa; background: #fff; }
+.admin-form input { width: 100%; min-height: 40px; padding: 9px; border: 1px solid #aaa; font-size: 14px; }
+.admin-form button, .admin-button { min-height: 42px; border: 1px solid #333; background: #2d2d2d; color: #fff; font-size: 14px; font-weight: 700; cursor: pointer; }
+.admin-page { min-height: 100vh; padding: 30px 18px; background: #ebebe6; }
+.admin-panel { width: 100%; max-width: 650px; margin: 0 auto; padding: 25px; border: 2px solid #808080; background: #fff; }
+.admin-panel h1, .admin-panel h2 { text-align: center; }
+.admin-panel h1 { font-size: 22px; }
+.admin-panel h2 { margin-top: 28px; }
+.admin-description, .admin-empty { color: #555; text-align: center; }
+.admin-results { margin: 25px 0; }
+.admin-result { display: flex; justify-content: space-between; gap: 12px; padding: 14px 5px; border-bottom: 1px solid #ddd; }
+.admin-result strong { white-space: nowrap; }
+.admin-button { display: block; width: 100%; margin-top: 20px; }
+@media (max-width: 680px) {
+  .app-shell { padding: 8px; }
+  .urna-container { padding: 8px; }
+  .urna-title { min-height: 50px; font-size: 18px; }
+  .urna-layout { grid-template-columns: 1fr; }
+  .urna-screen { min-height: 330px; padding: 10px; gap: 8px; }
+  .candidate-photo { width: 125px; height: 170px; flex-basis: 125px; }
+  .number-display { width: 100%; font-size: 26px; }
+  .candidate-identification h2 { font-size: 16px; }
+  .numeric-keypad { min-height: 250px; }
+  .key-button { min-height: 55px; }
+  .urna-actions { grid-template-columns: 1fr 1fr; }
+  .urna-actions button { font-size: 14px; }
+}
+@media (max-width: 380px) {
+  .urna-screen { flex-direction: column; align-items: stretch; }
+  .candidate-photo { width: 150px; height: 170px; flex-basis: 170px; align-self: center; }
+  .candidate-identification { min-height: 100px; }
+}

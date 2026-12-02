@@ -1,0 +1,35 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAdmin() {
+      return request.auth != null
+        && request.auth.token.email == "jvbr4058@gmail.com";
+    }
+
+    match /votos/{voteId} {
+      allow read: if isAdmin();
+
+      allow create: if request.auth != null
+        && request.auth.token.firebase.sign_in_provider == "anonymous"
+        && voteId == request.auth.uid
+        && request.resource.data.keys().hasAll([
+          "uid", "candidato", "numero", "createdAt"
+        ])
+        && request.resource.data.keys().hasOnly([
+          "uid", "candidato", "numero", "createdAt"
+        ])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.candidato is string
+        && request.resource.data.numero in ["13", "22", "44", "BRANCO"]
+        && request.resource.data.createdAt is timestamp;
+
+      allow update, delete: if false;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
