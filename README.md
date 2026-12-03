@@ -35,12 +35,6 @@ Além disso, o projeto busca contribuir para o combate à desinformação, incen
 - Interface responsiva e intuitiva.
 - Integração com Firebase.
 
-## 🌐 Aplicação Online
-
-Acesse o sistema através do link:
-
-**https://urna-cidada-f24bc.web.app/**
-
 ## 👨‍💻 Integrantes do Grupo
 
 - Davi Rocha Lopes Lima
