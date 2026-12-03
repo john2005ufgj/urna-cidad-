@@ -1,55 +1,62 @@
-# Urna Cidadã — simulação acadêmica
+# 🗳️ Urna Cidadã
 
-Projeto React + Vite baseado no layout do código Java Swing fornecido.
+Projeto desenvolvido para a disciplina de Programação Orientada a Objetos (POO) e Extensão Curricular, com o objetivo de simular o funcionamento de uma urna eletrônica de forma educativa e interativa.
 
-## O que está configurado
+## 📖 Sobre o Projeto
 
-- Firebase Authentication: sessão anônima para votação e Email/Senha para o painel administrativo.
-- Firestore: gravação direta dos votos na coleção `votos`.
-- Firebase Hosting: publicação do front-end.
-- Regras do Firestore: cada sessão anônima pode criar apenas seu próprio documento; somente `jvbr4058@gmail.com` pode ler os resultados.
-- Não utiliza Cloud Functions e não exige mudança para o plano Blaze.
+A Urna Cidadã é uma aplicação web desenvolvida para promover a educação cidadã e o entendimento do processo eleitoral brasileiro. Por meio de uma interface simples e intuitiva, os usuários podem realizar simulações de votação e compreender melhor o funcionamento de uma urna eletrônica.
 
-## Instalar e executar
+Além disso, o projeto busca contribuir para o combate à desinformação, incentivando a conscientização sobre a importância da participação democrática e do voto consciente.
 
-Requisitos: Node.js 20+ e Firebase CLI.
+## 🎯 Objetivos
 
-Na raiz do projeto:
+- Simular o processo de votação eletrônica.
+- Demonstrar conceitos de cidadania e democracia.
+- Incentivar a educação eleitoral.
+- Aplicar conhecimentos de Programação Orientada a Objetos e desenvolvimento web.
+- Utilizar serviços de armazenamento em nuvem para registro e consulta de dados.
 
-```bash
-npm install
-npm run dev
-```
+## 🚀 Tecnologias Utilizadas
 
-## Publicar no Firebase
+- HTML5
+- CSS3
+- JavaScript
+- React
+- Vite
+- Firebase
+- Firestore Database
 
-O arquivo `.firebaserc` já aponta para o projeto `urna-cidada-f24bc`.
+## ⚙️ Funcionalidades
 
-```bash
-npm run deploy
-```
+- Cadastro de candidatos.
+- Simulação de votação.
+- Registro de votos em banco de dados.
+- Apuração dos resultados.
+- Interface responsiva e intuitiva.
+- Integração com Firebase.
 
-Esse comando compila o projeto e publica apenas as regras do Firestore e o Hosting. Não implanta Cloud Functions.
+## 🌐 Aplicação Online
 
-## Conferir no Firebase Console
+Acesse o sistema através do link:
 
-1. Authentication > Sign-in method: habilite Anonymous e Email/Password.
-2. Authentication > Users: cadastre o administrador `jvbr4058@gmail.com` com uma senha que você saiba.
-3. Firestore Database: confirme que o banco `(default)` está criado.
-4. As regras incluídas neste projeto podem ser publicadas pelo comando `npm run deploy`.
+**https://urna-cidada-f24bc.web.app/**
 
-A senha administrativa não está gravada no código.
+## 👨‍💻 Integrantes do Grupo
 
-## Fotos dos candidatos
+- Davi Rocha Lopes Lima
+- Ícaro José Sousa do Carmo
+- João Vitor Souza
+- João Pedro Mascarenhas
+- Pedro Lucas Pinho
 
-O projeto procura os arquivos em `public/images/`:
+## 📚 Disciplina
 
-- `lula.jpeg`
-- `candidato2.jpg`
-- `candidato3.jpg`
+Programação Orientada a Objetos (POO)
 
-A pasta `public/images` está incluída. Adicione as imagens correspondentes que você tem autorização para usar. Se uma foto estiver ausente, a interface mostra "Imagem não encontrada".
+## 🎓 Instituição
 
-## Aviso
+Projeto acadêmico desenvolvido para fins educacionais e de extensão universitária.
 
-Este é um projeto acadêmico demonstrativo. Não é um sistema oficial de votação e não deve ser utilizado em eleições reais. A restrição de um voto por UID anônimo é apenas uma proteção básica de demonstração; não confirma a identidade do eleitor e não impede a criação de novas sessões.
+## 📄 Licença
+
+Este projeto foi desenvolvido exclusivamente para fins acadêmicos.
