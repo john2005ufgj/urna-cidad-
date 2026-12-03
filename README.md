@@ -49,8 +49,8 @@ Programação Orientada a Objetos (POO)
 
 ## 🎓 Instituição
 
-Projeto acadêmico desenvolvido para fins educacionais e de extensão universitária.
+Centro Universitário Jorge Amado, Campus Paralela.
 
 ## 📄 Licença
+Projeto acadêmico desenvolvido para fins educacionais e de extensão universitária.
 
-Este projeto foi desenvolvido exclusivamente para fins acadêmicos.
